@@ -1,13 +1,13 @@
 name: CI
 
-on: [push, pull_request]
+on: [ push, pull_request ]
 
 jobs:
   build:
     runs-on: ubuntu-latest
     strategy:
       matrix:
-        node-version: [24.x]
+        node-version: [ 24.x ]
 
     steps:
       - uses: actions/checkout@v7
@@ -31,7 +31,7 @@ jobs:
       - run: pnpm test:unit
 
       - name: Cypress run
-        uses: cypress-io/github-action@v7.4.10
+        uses: cypress-io/github-action@v7.4.11
         with:
           build: pnpm build
           start: pnpm dev

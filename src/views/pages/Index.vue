@@ -97,21 +97,11 @@
       </Reveal>
 
       <div class="why-lines font-serif-display">
-        <Reveal :delay="0"
-          ><p>{{ t('why_l1') }}</p></Reveal
-        >
-        <Reveal :delay="80"
-          ><p class="muted">{{ t('why_l2') }}</p></Reveal
-        >
-        <Reveal :delay="160"
-          ><p class="muted">{{ t('why_l3') }}</p></Reveal
-        >
-        <Reveal :delay="240"
-          ><p class="muted">{{ t('why_l4') }}</p></Reveal
-        >
-        <Reveal :delay="320"
-          ><p>{{ t('why_l5') }}</p></Reveal
-        >
+        <Reveal :delay="0"><p>{{ t('why_l1') }}</p></Reveal>
+        <Reveal :delay="80"><p class="muted">{{ t('why_l2') }}</p></Reveal>
+        <Reveal :delay="160"><p class="muted">{{ t('why_l3') }}</p></Reveal>
+        <Reveal :delay="240"><p class="muted">{{ t('why_l4') }}</p></Reveal>
+        <Reveal :delay="320"><p>{{ t('why_l5') }}</p></Reveal>
       </div>
 
       <div class="why-points">
